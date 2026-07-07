@@ -1,0 +1,54 @@
+{
+  "candidateId": "18a3186e-3b68-4422-abfa-98b0f07c6f56",
+  "projectId": "ds-ai-ai-https-www-lovart-ai-lovable-lib-tv-design-system",
+  "runId": "f51c4934-385c-45a8-b761-ec63ec74504f",
+  "conversationId": "6ff033a3-caa4-440d-89f8-b8601305e134",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md, PROVENANCE.md, assets/README.md after a successful run.",
+    "detectedAt": 1783398570187
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6626,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4352,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2102,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 8874,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "PROVENANCE.md",
+      "label": "PROVENANCE.md",
+      "size": 1352,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "assets/README.md",
+      "label": "assets/README.md",
+      "size": 445,
+      "copied": true
+    }
+  ]
+}

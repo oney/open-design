@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "canvas-ai-creation-workbench-design-system-mra644ul",
+  "title": "Canvas AI Creation Workbench Design System",
+  "version": "0.1.0",
+  "description": "Reusable Open Design package for a web-based generative AI creation workspace centered on an infinite canvas.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
